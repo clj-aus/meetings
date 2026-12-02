@@ -8,13 +8,13 @@ code shown.
 
 | Date | Session | Notes |
 |---|---|---|
-| 2026-09-16 | clj-aus #1 — Three native Clojures, one C game library | [notes](./2026-09-16-three-native-clojures) |
+| 2026-09-16 | clj-aus #1: Three native Clojures, one C game library | [notes](./2026-09-16-three-native-clojures) |
 | 2026-11-24 | clj-aus #2: Jolt since September, and Clojure on the Wii | [notes](./2026-11-24-jolt-and-clojure-on-the-wii) |
 
 ## Proposing a talk
 
-Open an issue. Tell us roughly what you'd cover and how long you'd want —
-lightning talks are 5–10 minutes, main talks 30–40.
+Open an issue. Tell us roughly what you'd cover and how long you'd want.
+Lightning talks are 5 to 10 minutes and main talks run 30 to 40.
 
 You don't need to be an expert and you don't need a finished thing. "Here's
 something I built and here's what surprised me" is a great talk. First-time

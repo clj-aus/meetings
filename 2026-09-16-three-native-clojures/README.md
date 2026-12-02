@@ -1,4 +1,4 @@
-# clj-aus #1 — Three native Clojures, one C game library
+# clj-aus #1: Three native Clojures, one C game library
 
 **Wednesday 16 September 2026, 6:30–7:30pm AEST · Online**
 [Meetup event](https://www.meetup.com/clojure-australia/events/316277511/)
@@ -9,11 +9,11 @@ raylib is a C game library. Clojure isn't just one language any more, so this
 talk runs the same raylib examples under three different Clojures and looks at
 where each one puts the boundary to C:
 
-- **Jolt** — Clojure on Chez Scheme, calling `libraylib` directly over its C
+- **Jolt**: Clojure on Chez Scheme, calling `libraylib` directly over its C
   ABI through `jolt.ffi`. No wrapper library, no codegen, no C shim.
-- **jank** — Clojure compiled to a native binary through C++/LLVM, where
+- **jank**: Clojure compiled to a native binary through C++/LLVM, where
   `(:include "raylib.h")` turns raylib into ordinary interop.
-- **JVM Clojure** — over coffi and JDK 22+'s Panama Foreign Function & Memory
+- **JVM Clojure**: over coffi and JDK 22+'s Panama Foreign Function & Memory
   API, where the runtime does the marshalling for you.
 
 The interesting part is the ABI. raylib passes structs *by value* everywhere,
