@@ -5,7 +5,7 @@
 
 ![clj-aus #3 on Jitsi: five people on the call while Crispin Wellington shares his screen](./session.jpg)
 
-## Talks
+## Talk
 
 **ECA in a Clojure workflow, by Crispin Wellington.** Crispin joined from Perth
 to show how he works with [ECA](https://github.com/editor-code-assistant/eca),
@@ -20,11 +20,11 @@ pictures, including this one:
 
 ![A generated picture of a giant chicken in a Santa hat with a Clojure badge, next to a new Pirate Cove project](./generated-chicken.jpg)
 
-**The Jolt year in review, by Burin Choomnuan.** A look back at what people built
-this year around [Jolt](https://github.com/jolt-lang/jolt), Clojure on Chez
-Scheme, with a few demos.
-[awesome-jolt](https://github.com/jlt-commons/awesome-jolt) lists projects to
-try.
+**The Jolt year in review** was planned for the second half, but Crispin's talk
+and the questions ran well past an hour, so we've held it over for a later
+session. Until then, [awesome-jolt](https://github.com/jlt-commons/awesome-jolt)
+lists projects built with [Jolt](https://github.com/jolt-lang/jolt), Clojure on
+Chez Scheme.
 
 ## Recording
 
