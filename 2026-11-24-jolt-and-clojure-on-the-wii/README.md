@@ -21,11 +21,19 @@ Scheme. This is a quick tour of what it can do now without a JVM, using
 PostgreSQL and SQLite, Ring, reitit-core and clj-http-lite unmodified, Transit
 and Fressian, and OpenTelemetry.
 
+![Slide: jdbc.core over SQLite in Jolt](./jolt-sqlite.jpg)
+
 **Clojure on the Wii.** The Wii has a 32-bit big-endian PowerPC. Jolt had run
 on 32-bit before, but never on a big-endian machine or built from another one,
 so the talk walks through what that took, then plays four games live in the Dolphin emulator:
 Balloon Pop, Star Catcher, Shake Race and Super Mona. The project goes open
 source on the night.
+
+![A TV showing "Hello from Clojure (jolt) on the Wii!", with the Wii beside it](./clojure-on-a-real-wii.jpg)
+
+| Star Catcher | Shake Race |
+|---|---|
+| ![Star Catcher: a basket catching falling stars at night](./star-catcher.jpg) | ![Shake Race: four racers at the finish line](./shake-race.jpg) |
 
 ## Source
 
