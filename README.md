@@ -10,6 +10,7 @@ code shown.
 |---|---|---|
 | 2026-09-16 | clj-aus #1: Three native Clojures, one C game library | [notes](./2026-09-16-three-native-clojures) |
 | 2026-11-24 | clj-aus #2: Jolt since September, and Clojure on the Wii | [notes](./2026-11-24-jolt-and-clojure-on-the-wii) |
+| 2026-12-17 | clj-aus #3: ECA in a Clojure workflow, and the Jolt year in review | [notes](./2026-12-17-eca-in-a-clojure-workflow) |
 
 ## Proposing a talk
 
